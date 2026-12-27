@@ -1,34 +1,18 @@
-JF CELULARES — Página de divulgação 1.0.0
+JF CELULARES — Página de divulgação 1.0.1
 
-A página já está configurada com o link de convite do grupo informado.
-Para alterar o convite futuramente: abra index.html em um editor de texto,
-localize https://chat.whatsapp.com/ (aparece duas vezes) e troque os dois
-endereços pelo convite novo. Em HTML, escreva & como &amp; dentro do href.
+Nesta versão, todos os arquivos estão na raiz, sem subpastas.
+O design, conteúdo, animação e link do grupo foram mantidos.
 
-COMO ABRIR LOCALMENTE
-1. Extraia todos os arquivos em uma pasta.
-2. Abra index.html no navegador. Mantenha style.css e a pasta assets juntos.
+1. Extraia o ZIP; não envie o ZIP ao GitHub.
+2. Abra os arquivos extraídos e envie para a raiz do seu repositório:
+   index.html, style.css, hero.webp e logo.webp.
+3. Se for solicitado, substitua/atualize o index.html e o style.css antigos.
+4. Confirme o envio (Commit changes). O arquivo .nojekyll, se já existe
+   no repositório, deve ser mantido. O LEIA-ME.txt é opcional.
+5. Aguarde a atualização do GitHub Pages e recarregue a página.
+   No computador, use Ctrl+F5 para recarregar sem o cache.
 
-COMO PUBLICAR NO GITHUB PAGES
-1. Crie um repositório público no GitHub, por exemplo jf-celulares.
-2. Envie o CONTEÚDO extraído do ZIP para a raiz da branch main:
-   index.html, style.css, a pasta assets e .nojekyll.
-   Não envie somente o arquivo ZIP, nem coloque tudo numa subpasta.
-3. Abra Settings > Pages.
-4. Em Build and deployment, escolha Deploy from a branch.
-5. Selecione main e /(root). Clique em Save.
-6. Aguarde a publicação e abra a URL exibida na seção Pages.
-   Geralmente https://SEU-USUARIO.github.io/jf-celulares/
-7. Teste os dois botões de entrada no grupo no celular e no PC.
+Se uma antiga pasta assets já existir, não é preciso apagá-la.
 
-A página é estática. Não precisa de Node.js, Python, banco, API,
-login ou servidor próprio. Não coleta dados pessoais.
-O único destino dos botões é o convite do grupo no WhatsApp.
-O endereço do convite é público no HTML; use um convite próprio
-para divulgação e revogue-o se desejar interromper novas entradas.
-
-Guia oficial:
-https://docs.github.com/pt/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
-
-A aprovação de publicações/anúncios por redes sociais não é garantida.
-Divulgue somente serviços autorizados e legítimos.
+O link do grupo está configurado nos dois botões do index.html.
+Para trocar o convite mais tarde, substitua os dois endereços.

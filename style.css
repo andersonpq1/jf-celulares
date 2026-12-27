@@ -25,7 +25,7 @@ a{color:inherit}
 .brand-name{font-weight:850;letter-spacing:-.025em;font-size:clamp(20px,3vw,28px);line-height:1.12}
 .brand-description{color:#ffdf8e;font-size:13px;font-weight:650;letter-spacing:.06em;text-transform:uppercase}
 .hero{position:relative;overflow:hidden;min-height:520px;display:flex;align-items:center;isolation:isolate;background:#101011;border-bottom:3px solid var(--red)}
-.hero-image{position:absolute;inset:0 0 0 auto;width:78%;z-index:-2;background-image:url("./assets/hero.webp");background-position:center right;background-size:cover}
+.hero-image{position:absolute;inset:0 0 0 auto;width:78%;z-index:-2;background-image:url("./hero.webp");background-position:center right;background-size:cover}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#101011 0%,#101011 17%,#101011ed 36%,#10101196 58%,#10101120 82%),linear-gradient(0deg,#11111480 0%,transparent 35%)}
 .hero-content{padding-block:62px 66px}
 .hero-copy{max-width:620px}
