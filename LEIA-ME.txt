@@ -1,0 +1,34 @@
+JF CELULARES — Página de divulgação 1.0.0
+
+A página já está configurada com o link de convite do grupo informado.
+Para alterar o convite futuramente: abra index.html em um editor de texto,
+localize https://chat.whatsapp.com/ (aparece duas vezes) e troque os dois
+endereços pelo convite novo. Em HTML, escreva & como &amp; dentro do href.
+
+COMO ABRIR LOCALMENTE
+1. Extraia todos os arquivos em uma pasta.
+2. Abra index.html no navegador. Mantenha style.css e a pasta assets juntos.
+
+COMO PUBLICAR NO GITHUB PAGES
+1. Crie um repositório público no GitHub, por exemplo jf-celulares.
+2. Envie o CONTEÚDO extraído do ZIP para a raiz da branch main:
+   index.html, style.css, a pasta assets e .nojekyll.
+   Não envie somente o arquivo ZIP, nem coloque tudo numa subpasta.
+3. Abra Settings > Pages.
+4. Em Build and deployment, escolha Deploy from a branch.
+5. Selecione main e /(root). Clique em Save.
+6. Aguarde a publicação e abra a URL exibida na seção Pages.
+   Geralmente https://SEU-USUARIO.github.io/jf-celulares/
+7. Teste os dois botões de entrada no grupo no celular e no PC.
+
+A página é estática. Não precisa de Node.js, Python, banco, API,
+login ou servidor próprio. Não coleta dados pessoais.
+O único destino dos botões é o convite do grupo no WhatsApp.
+O endereço do convite é público no HTML; use um convite próprio
+para divulgação e revogue-o se desejar interromper novas entradas.
+
+Guia oficial:
+https://docs.github.com/pt/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+
+A aprovação de publicações/anúncios por redes sociais não é garantida.
+Divulgue somente serviços autorizados e legítimos.
